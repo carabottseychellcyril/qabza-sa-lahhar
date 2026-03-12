@@ -831,7 +831,7 @@
                 this.isGameOver = false;
                 this.levelCompleted = false;
                 this.isPaused = false;
-                this.isAutoRunner = GameData.currentLevel >= 4; // Auto-run from level 4 onwards
+                this.isAutoRunner = GameData.currentLevel >= 4 && GameData.currentLevel !== 10; // Auto-run for levels 4-9, not boss
                 this.lastJumpState = false; // For mobile jump detection
 
                 this.cameras.main.setBackgroundColor(theme.sky);
